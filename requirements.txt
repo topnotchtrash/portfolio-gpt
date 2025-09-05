@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sentence-transformers
+faiss-cpu
+langgraph
+sse-starlette
+langchain-ollama
+langchain-openai
+pytest
+httpx
